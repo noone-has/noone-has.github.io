@@ -5,35 +5,33 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta http-equiv=“X-UA-Compatible” content=“ie=edge”>
         <title>Portfolio</title>
-        <link rel="stylesheet" href="https://noone-has.github.io/styles.css">
+        <link rel="stylesheet" href="styles.css">
         <script src="script.js"></script>
     </head>
     <body>
         <div class="background-box">
+
+            <h1 class="foreground">Programming Portfolio</h1>
+
+            <h2>of Silvijn van Komen</h2>
+            <h3>About me</h3>
+            <p>
+                My name is Silvijn and I am a game programmer with an interest in tools programming. 
+                I started programming out of boredom during the covid lockdown in 2020, and kept the interest ever since.
+                In 2022 I picked up Unity and loved the feeling making code feel alive in the form of a game.
+                I am currently studying Creative Media & Game Technologies at Hanze University in Groningen, Netherlands.
+            </p>
+        </div>
+        
+        <div class="projects-content">
             <div class="tab">
-                <button class="tablinks" onclick="openTab(event, 'main')">main</button>
-                <button class="tablinks" onclick="openTab(event, 'test')">test</button>
+                <button class="tablinks" onclick="openTab(event, 'borneo')">Borneo</button>
+                <button class="tablinks" onclick="openTab(event, 'rsurvival')">RSurvival</button>
+                <button class="tablinks" onclick="openTab(event, 'rrr')">Run Run Robot</button>
             </div>
 
-            <div id="test" class="tabcontent">
-                hiii :3
-            </div>
 
-            <div id="main" class="tabcontent">
-                <h1 class="foreground">Programming Portfolio</h1>
-
-                <h2>of Silvijn van Komen</h2>
-
-                <h3>About me</h3>
-                <p>
-                    My name is Silvijn and I am a game programmer with an interest in tools programming. 
-                    I started programming out of boredom during the covid lockdown in 2020, and kept the interest ever since.
-                    In 2022 I picked up Unity and loved the feeling making code feel alive in the form of a game.
-                    I am currently studying Creative Media & Game Technologies at Hanze University in Groningen, Netherlands.
-                </p>
-
-                <h1>Projects</h1>
-
+            <div id="borneo" class="tabcontent">
                 <h2>Borneo - School Project</h2>
                 Engine: Unity 6
                 <img src="Borneo/Borneo-main.png" class="image-main">
@@ -43,7 +41,6 @@
                     The animals are presented as friendly and they help you collect parts of your crashlanded plane to get back.
                     Main gameplay is centered around minigames.
                 </p>
-
                 <h4>My role</h4>
                 I was the main programmer in charge of coding systems for the game. Along other things, I made a Dialogue/Cutscene system and all the Minigames.
                 <h4>Minigames</h4>
@@ -54,7 +51,6 @@
                     <img src="Borneo/Borneo-MG1.jpg" class="image-secondary"> <img src="Borneo/Borneo-MG2.jpg" class="image-secondary"> <img src="Borneo/Borneo-MG3.jpg" class="image-secondary">
                 </div>
                 <a href="script-files/GyroControl.cs" target="_blank">Download GyroControl.cs</a>
-
                 <h4>Dialogue</h4>
                 To tell the story of the game, we needed a system that displays dialogue and animates cutscenes. It needed to have support for localization, because the game had 3 languages.
                 I made a script that does both of these.
@@ -66,7 +62,8 @@
                 </div>
                 <a href="script-files/DialogueShower.cs" target="_blank">Download DialogueShower.cs</a>
                 <a href="script-files/CameraManager.cs" target="_blank">Download CameraManager.cs</a>
-
+            </div>
+            <div id="rsurvival" class="tabcontent">
                 <h2>RSurvival - Passion Project</h2>
                 Engine: Unity 2022
                 <img src="RSurvival/RSurvival-main.png" class="image-main">
@@ -92,6 +89,8 @@
                     As of now the scripts related to generation the world are: Biome.cs, BiomeManager.cs, Chunk.cs, ChunkLoader.cs, ColorMapper.cs, LevelOfDetail.cs, PropGenerator.cs, SaveManager.cs, TerrainGenerator.cs, TextureGenerator.cs and WorldManager.cs 
                     and can be viewed <a href="https://codeberg.org/noonehas/RSurvival/src/branch/NewTerrainGeneration/Assets/Scripts/World" target="_blank"> here</a>
                 </p>
+            </div>
+            <div id="rrr" class="tabcontent">
                 <h2>Run Run Robot - School Project</h2>
                 Engine: GameMaker
                 <h4>My role</h4>
@@ -107,14 +106,10 @@
                 <img src="Run_Run_Robot/RRR_DialogueGif.gif" class="image-main">
                 No downloads because all code is in-editor with GameMaker.
                 <h2>This very website</h2>
-
                 Making this website has been my first time using HTML/CSS, and i've really enjoyed it so far.
-
                 <p>Source code available <a href="https://github.com/noone-has/noone-has.github.io" target="_blank">here</a></p>
-
                 <img src="giphy.gif">
             </div>
-            
         </div>
     </body>
 </html>

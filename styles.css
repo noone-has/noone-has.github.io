@@ -6,7 +6,7 @@
     display: flex;
     flex-direction: column;
     height: 100%;
-    width: 70%;
+    width: 100%;
     padding: 10px;
     margin: 0px;
     background-color: rgb(38, 38, 38);
@@ -64,11 +64,34 @@ h3{
     margin: 3px;
 }
 
+.projects-content{
+    background-color: rgb(38, 38, 38);;
+    padding: 10px;
+
+    display: flex;
+    align-items: flex-start;
+    align-content: flex-start;
+    justify-content: flex-start;
+    justify-items: flex-start;
+    flex-direction: row;
+
+    border: 2px solid #aaaaaa;
+}
+
 /* Style the tab */
 .tab {
-  overflow: hidden;
-  border: 1px solid #ccc;
-  background-color: #f1f1f1;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    height: 1000px;
+    width: 50px;
+    align-self: inherit;
+    background-color: #747474;
+    justify-content: flex-start;
+    align-items: center;
+
+    overflow: hidden;
+    border: 1px solid #aaaaaa;
 }
 
 /* Style the buttons that are used to open the tab content */
@@ -96,6 +119,8 @@ h3{
 .tabcontent {
   display: none;
   padding: 6px 12px;
-  border: 1px solid #ccc;
+  border: 0px solid #ccc;
   border-top: none;
+
+  width: 70%;
 }
